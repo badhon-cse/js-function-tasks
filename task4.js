@@ -8,7 +8,6 @@ function count_zero(str) {
       count++;
     }
   }
-
   return count;
 }
 
